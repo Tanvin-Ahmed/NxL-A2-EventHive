@@ -5,9 +5,9 @@ EventHive is a backend API for community events and ticket booking. Organizers c
 ## Tech stack
 
 - Node.js
-- TypeScript (`strict`)
+- TypeScript
 - Express 5
-- PostgreSQL with `pg` (`Pool`) and parameterized SQL
+- PostgreSQL with `pg` and parameterized SQL
 - Zod for request validation
 - bcrypt for password hashing
 - jsonwebtoken for authentication
